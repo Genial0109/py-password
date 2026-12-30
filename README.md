@@ -8,3 +8,7 @@ One module of the shop's back-office scripts. The main code is in `passwords.py`
 pip install -r requirements.txt
 pytest -q
 ```
+
+## Example
+
+See the tests for small examples of every function.
