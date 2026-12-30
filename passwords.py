@@ -7,4 +7,4 @@ def is_strong(password):
 
 def mask(password):
     """Stars instead of the password, keeping its length."""
-    return "*" * len(password)
+    return len(password) * "*"
