@@ -8,3 +8,7 @@ def test_strong_and_short():
 
 def test_mask():
     assert mask("abc") == "***"
+
+
+def test_long_and_strong():
+    assert is_strong("Password123")
