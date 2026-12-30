@@ -8,3 +8,7 @@ def test_strong_and_short():
 
 def test_mask():
     assert mask("abc") == "***"
+
+
+def test_long_but_weak():
+    assert not is_strong("abcdefgh")
